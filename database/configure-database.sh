@@ -8,11 +8,14 @@ DROP DATABASE IF EXISTS fallingfruit_db;
 DROP USER IF EXISTS fallingfruit;
 CREATE USER fallingfruit WITH PASSWORD '$PASSWORD';
 CREATE DATABASE fallingfruit_db OWNER fallingfruit;
-CREATE EXTENSION IF NOT EXISTS postgis;
-CREATE EXTENSION IF NOT EXISTS intarray;
+EOF
+
+sudo -u postgres psql -d fallingfruit_db -v ON_ERROR_STOP=1 <<EOF
+CREATE EXTENSION IF NOT EXISTS postgis WITH SCHEMA public;
+CREATE EXTENSION IF NOT EXISTS intarray WITH SCHEMA public;
 EOF
 
 echo "DATABASE_URL=postgres://fallingfruit:$PASSWORD@localhost:5432/fallingfruit_db?sslmode=disable" > .env
-echo "DBMATE_MIGRATIONS_DIR=./migrations" >> .env
+echo "DBMATE_MIGRATIONS_DIR=./migrations2" >> .env
 
 dbmate up

@@ -18,6 +18,7 @@ SET xmloption = content;
 SET client_min_messages = warning;
 SET row_security = off;
 
+
 --
 -- Name: add_observation_photo(); Type: FUNCTION; Schema: public; Owner: -
 --
@@ -603,15 +604,6 @@ CREATE SEQUENCE public.routes_id_seq
 --
 
 ALTER SEQUENCE public.routes_id_seq OWNED BY public.routes.id;
-
-
---
--- Name: schema_migrations; Type: TABLE; Schema: public; Owner: -
---
-
-CREATE TABLE public.schema_migrations (
-    version character varying(255) NOT NULL
-);
 
 
 --
@@ -1231,12 +1223,6 @@ CREATE INDEX photos_user_id_idx ON public.photos USING btree (user_id);
 
 CREATE INDEX refresh_tokens_user_id_idx ON public.refresh_tokens USING btree (user_id);
 
-
---
--- Name: unique_schema_migrations; Type: INDEX; Schema: public; Owner: -
---
-
-CREATE UNIQUE INDEX unique_schema_migrations ON public.schema_migrations USING btree (version);
 
 
 --
