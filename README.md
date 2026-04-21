@@ -33,6 +33,14 @@ I just did `apt install postgresql`.
 sudo service postgresql start
 ```
 
+#### install postgis
+
+PostGIS is required for geographic data support. It is installed automatically by `configure-database.sh`, but can also be installed manually:
+
+```
+sudo apt-get install -y postgis postgresql-postgis
+```
+
 #### create env file
 
 ## Deployment
