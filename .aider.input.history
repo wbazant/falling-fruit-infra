@@ -13,3 +13,11 @@
 
 # 2026-04-21 10:03:32.230196
 +Fix ERROR:  role "fallingfruit" already exists
+
+# 2026-04-21 10:07:31.844687
++Suggest fix for Error: pq: extension "postgis" is not available (0A000)
++
+
+# 2026-04-21 10:07:31.845072
++Suggest fix for Error: pq: extension "postgis" is not available (0A000)
++
