@@ -16,7 +16,8 @@ CREATE EXTENSION IF NOT EXISTS intarray WITH SCHEMA public;
 EOF
 
 echo "DATABASE_URL=postgres://fallingfruit:$PASSWORD@localhost:5432/fallingfruit_db?sslmode=disable" > .env
-echo "DBMATE_MIGRATIONS_DIR=./migrations2" >> .env
+echo "DBMATE_MIGRATIONS_DIR=./migrations" >> .env
+echo "DBMATE_NO_DUMP_SCHEMA=1" >> .env
 
 dbmate up
 

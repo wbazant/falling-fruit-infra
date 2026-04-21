@@ -16,6 +16,7 @@ scripts/configure.sh
 This installs the needed tools.
 
 ### database
+
 #### install dbmate
 
 TODO a couple of options:
@@ -27,21 +28,17 @@ Docker available, but so is npm and installing the binary locally. I just instal
 
 #### install postgresql
 
-I just did `apt install postgresql`. 
-
 ```
+sudo apt-get install -y postgresql postgis postgresql-postgis
 sudo service postgresql start
 ```
 
-#### install postgis
-
-PostGIS is required for geographic data support. It is installed automatically by `configure-database.sh`, but can also be installed manually:
-
+#### configure database
+This creates a new database with the right schema:
 ```
-sudo apt-get install -y postgis postgresql-postgis
+scripts/configure-database.sh
 ```
 
-#### create env file
 
 ## Deployment
 
@@ -54,3 +51,9 @@ ssh falling-fruit-server "scripts/deploy.sh <build target|all>"
 - update crontab
 - apply database migrations
 - restart
+
+
+## How to contribute
+
+### Writing migrations
+Migrations live in `database/migrations` folder. 
