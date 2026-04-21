@@ -19,3 +19,5 @@ echo "DATABASE_URL=postgres://fallingfruit:$PASSWORD@localhost:5432/fallingfruit
 echo "DBMATE_MIGRATIONS_DIR=./migrations2" >> .env
 
 dbmate up
+
+sudo -u postgres psql -d fallingfruit_db -c "\dt"
