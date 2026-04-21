@@ -1,5 +1,5 @@
 -- migrate:up
-alter table types add column ja_name text;
+alter table public.types add column ja_name text;
 
 -- migrate:down
-alter table types drop column ja_name;
+alter table public.types drop column ja_name;

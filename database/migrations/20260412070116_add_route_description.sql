@@ -1,5 +1,5 @@
 -- migrate:up
-alter table routes add column description text;
+alter table public.routes add column description text;
 
 -- migrate:down
-alter table routes drop column description;
+alter table public.routes drop column description;

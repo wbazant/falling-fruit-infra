@@ -33,3 +33,12 @@
 
 # 2026-04-21 10:37:16.496031
 +Add call at the end to list names of tables
+
+# 2026-04-21 10:41:20.691607
++Fix: all tables are in the public schema, correct their names
+
+# 2026-04-21 10:41:20.691803
++Fix: all tables are in the public schema, correct their names
+
+# 2026-04-21 10:41:29.237852
++n
