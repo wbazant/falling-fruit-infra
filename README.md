@@ -56,4 +56,21 @@ ssh falling-fruit-server "scripts/deploy.sh <build target|all>"
 ## How to contribute
 
 ### Writing migrations
-Migrations live in `database/migrations` folder. 
+
+If you configured a local database, you can do:
+
+```
+cd database
+dbmate new 'name_of_your_migration_here'
+```
+
+Then edit a newly created file. Check it with
+```
+dbmate migrate
+dbmate status
+
+dbmate rollback
+dbmate status
+```
+If both directions apply cleanly, you can commit the change and submit a pull request.  
+
